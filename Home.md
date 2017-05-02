@@ -43,10 +43,3 @@ var productLink = html.get("Product Link");
 2. Ensure you have at least `v1.11.2` of jQuery.
 3. copy the file `Glean.js` to wherever you keep the .js plugins.
 4. You're done! Checkout how to use this plugin below.
-
-### Basic use
-To simplify things we will use the markdown heavy CMS Ghost
-to help aid this example.
-
-Say you have a post and you wish to have a custom link associated
-with it
