@@ -1,5 +1,5 @@
 <p style="background:#fae06d;color:#000;">
-![Glean by Daniel Tamkin](banner.png)
+![Glean by Daniel Tamkin](images/banner.png)
 </p>
 ***
 ### What is it?
